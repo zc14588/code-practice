@@ -7,3 +7,23 @@ __pycache__/
 Thumbs.db
 Desktop.ini
 *.tmp
+
+# Java
+*.class
+*.jar
+target/
+bin/
+out/
+*.iml
+
+# C / C++
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+
+# 虚拟环境
+venv/
+.venv/
+env/
